@@ -1,0 +1,175 @@
+/* ========== Base CSS (Your Original) ========== */
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #F5F5F5;
+}
+.abrand h1{
+    color: #000000;
+    text-align: center;
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    width: auto;
+    padding-top: 60px;
+    padding-bottom: 40px;
+}
+.abrand1{
+   background-color: white;
+   width: 96%;
+   height: auto; 
+   margin-left: 2%;
+   margin-right: 2%;
+   border: 1px solid #c2bdbd;
+   border-radius: 10px;
+   margin-bottom: 40px;
+   box-shadow: 5px 5px 5px 5px #dddcdc ;
+}
+.abrand1 h2{
+    color: #000000;
+    text-align: left;
+    font-size: 18px;
+    padding-top: 20Px;
+    padding-left: 20px;
+    padding-right: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.abrand2{
+    display: flex;
+    gap: 3%;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+.logo{
+    width: 18%;
+    height: 150px;
+    border: 1px solid #c2bdbd;
+    border-radius: 10px;
+}
+.abrand3{
+    margin-top: 20px;
+    display: flex;
+    gap: 3%;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+.logo2{
+    padding: 10px 10px 10px 10px;
+    height: 100%;
+}
+.logo2 img{
+    width: 100%;
+    height: 80%;
+    object-fit: contain; /* ensures logos don’t stretch */
+}
+.logo3{
+    margin-top: 20px;
+    width: 100%;
+    gap: 20%;
+    margin-bottom: 20px;
+}
+.logo3 input{
+    width: 85%;
+    padding: 16px 20px;
+    font-size: 16px;
+    border-radius: 8px ;
+    margin-right: 20px;
+    margin-bottom: 20px;
+    margin-left: 20px;
+    border: 1px solid #c2bdbd;
+}
+.logo3 button{
+    background: #C00000;
+    border: none;
+    font-size: 16px;
+    width: 120px;
+    height: 50.2px;
+    padding: 12px ;
+    color: white;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-right: 0;
+}
+
+/* ========== Responsive Media Queries ========== */
+
+/* Large laptops/desktops (≤1199px) */
+@media (max-width: 1199px) {
+  .abrand h1 {
+    font-size: 26px;
+  }
+  .logo {
+    width: 22%;
+    height: 140px;
+  }
+  .logo2 img {
+    height: 75%;
+  }
+}
+
+/* Tablets (≤991px) */
+@media (max-width: 991px) {
+  .abrand2, .abrand3 {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .logo {
+    width: 30%;
+    height: 130px;
+  }
+  .abrand h1 {
+    font-size: 24px;
+  }
+  .abrand1 h2 {
+    font-size: 16px;
+  }
+  .logo3 input {
+    width: 80%;
+    font-size: 15px;
+  }
+  .logo3 button {
+    width: 100px;
+    height: 45px;
+    font-size: 15px;
+  }
+}
+
+/* Mobile phones (≤767px) */
+@media (max-width: 767px) {
+  .abrand h1 {
+    font-size: 22px;
+    padding-top: 40px;
+    padding-bottom: 20px;
+  }
+  .abrand2, .abrand3 {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+  .logo {
+    width: 80%;
+    height: auto;
+  }
+  .logo2 img {
+    height: auto;
+    max-height: 120px;
+  }
+  .abrand1 h2 {
+    font-size: 14px;
+    text-align: center;
+  }
+  .logo3 {
+    flex-direction: column;
+    align-items: center;
+  }
+  .logo3 input {
+    width: 90%;
+    margin: 0 0 15px 0;
+    font-size: 14px;
+  }
+  .logo3 button {
+    width: 90%;
+    height: 45px;
+    font-size: 14px;
+  }
+}

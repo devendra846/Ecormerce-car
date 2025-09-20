@@ -1,0 +1,86 @@
+import React from "react";
+import "./ProductDetails.css";
+
+const ProductDetails = () => {
+  return (
+    <div className="product-page">
+      {/* -------- Left Section -------- */}
+      <div className="left-section">
+        <h2>Product details</h2>
+        <table className="details-table">
+          <tbody>
+            <tr>
+              <td>Odometer</td>
+              <td>100 km</td>
+              <td>Colour</td>
+              <td>Red</td>
+            </tr>
+            <tr>
+              <td>Transmission</td>
+              <td>Automatic</td>
+              <td>Fuel Type</td>
+              <td>Petrol – Premium ULP</td>
+            </tr>
+            <tr>
+              <td>Body</td>
+              <td>Sedan</td>
+              <td>Cylinders</td>
+              <td>14</td>
+            </tr>
+            <tr>
+              <td>Engine Size</td>
+              <td>2.0L</td>
+              <td>Engine Capacity</td>
+              <td>1991</td>
+            </tr>
+            <tr>
+              <td>Engine Type</td>
+              <td>TURBO DIRECT FINJ</td>
+              <td>Seats</td>
+              <td>5</td>
+            </tr>
+            <tr>
+              <td>Doors</td>
+              <td>4</td>
+              <td>Build Date</td>
+              <td>March 2023</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      {/* -------- Right Section -------- */}
+      <div className="right-section">
+        <div className="tabs">
+          <button className="active">Features</button>
+          <button>Dealer Comments</button>
+          <button>Optional Extras</button>
+        </div>
+
+        <div className="features-list">
+          <ul>
+            <li>12 Volt Power Outlet</li>
+            <li>Active Brake Assist</li>
+            <li>Airbag – Knee Driver</li>
+            <li>Active Bonnet</li>
+            <li>Apple Car Play</li>
+            <li>Adaptive Brakes</li>
+            <li>4ETS Electronic Traction System</li>
+            <li>Dual Front Airbag Package</li>
+            <li>Anti-lock Braking</li>
+            <li>Auto Climate Control with Dual Temp Zones</li>
+            <li>Active Steering</li>
+            <li>Adaptive Cruise Control</li>
+            <li>Attention Assist</li>
+            <li>Automatic Brake Hold</li>
+            <li>Active Blind Spot Assist</li>
+            <li>Active High Beam Control</li>
+            <li>Active Distance Assist</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default ProductDetails;

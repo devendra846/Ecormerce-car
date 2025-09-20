@@ -1,0 +1,556 @@
+
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height:50vh;
+  background-color: #F5F5F5; 
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.3);
+}
+.navbarcheck {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  width: 100%;
+  height: 64px;
+  background-color: white;
+  padding: 0 12px;
+  z-index: 1000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #000;   
+}
+
+.logocheck img {
+  width: clamp(40px, 8vw, 80px);  
+  height: auto;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.hamburgercheck {
+  display: none; 
+  background: transparent;
+  border: 0;
+  width: 40px;
+  height: 40px;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  padding: 6px;
+  cursor: pointer;
+}
+.hamburgercheck .bar {
+  width: 100%;
+  height: 3px;
+  background: #fff;
+  border-radius: 2px;
+}
+
+.nav-linkscheck {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  list-style: none;
+}
+.nav-linkscheck a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  transition: color 0.3s ease;
+}
+.nav-linkscheck a:hover {
+  color: #C00000;
+}
+
+.signin-btn {
+  background: #C00000;
+  border: none;
+  font-size: 14px;
+  min-width: 96px;
+  height: 40px;
+  padding: 10px 16px;
+  color: white;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.herocheck {
+  min-height: 60vh;
+  width: 75vw; 
+  margin-top: 100px;
+  border-radius: 8px;
+  margin-left: 200px;
+  margin-right: 200px;            
+  background-size: cover;   
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+
+  padding: 0 16px;
+  overflow: hidden;
+  max-width: 100%;  
+}
+
+.herocheck img {
+  width: 100%;
+  height: 60vh;
+  object-fit: cover;
+}
+
+
+.buycheck{
+      min-height: auto;
+  width: 75vw; 
+  border-radius: 8px;
+  margin-left: 200px;
+  margin-right: 200px; 
+  display: flex;
+}
+.kmcheck{
+      min-height: auto;
+  width: 75vw; 
+  border-radius: 8px;
+  margin-left: 200px;
+  margin-right: 200px; 
+  padding-top: 30px;
+  display: flex;
+  background-color: white;
+}
+.km{
+    width: 25%;
+    text-align: center;
+}
+.km h4{
+    color: #8b8787;
+    font-size: 16px;
+    gap: 10px;
+}
+.km h3{
+    color: #000;
+    font-size: 18px;
+    font-weight: 600;
+}
+.name{
+    width: 50%;
+    background-color: white;
+    padding: 20px;
+
+}
+.name h1{
+    color: #000;
+    font-size: 25px;
+    padding-bottom: 10px;
+font-family: Arial, Helvetica, sans-serif;
+font-weight: 600;
+}
+.name p{
+    color: #8b8787;
+    font-size: 16px;
+    gap: 10px;
+}
+
+.price{
+     width: 50%;
+    background-color: white;
+    padding: 20px;
+    text-align: end;
+}
+.price h2{
+    color: #d30909;
+    font-size: 25px;
+    padding-bottom: 10px;
+font-family: Arial, Helvetica, sans-serif;
+font-weight: 600;
+}
+.price p{
+    color: #8b8787;
+    font-size: 16px;
+    padding-bottom: 10px;
+}
+.check{
+        min-height: auto;
+  width: 75vw; 
+  border-radius: 8px;
+  margin-left: 200px;
+  margin-right: 200px; 
+  padding-top: 30px;
+  display: flex;
+  background-color: white;
+  gap: 30px;
+  padding-left: 180px;
+  padding-top: 60px;
+
+}
+.btn12 {
+    width: 25%;
+    font-size: 16px;
+    padding: 10px 20px ;
+    font-weight: 600;
+    background-color: #d30909;
+    border: none;
+    color: white;
+    border-radius: 5px;
+   
+}
+.btn14 {
+    width: 25%;
+    font-size: 16px;
+    color: white;
+    padding: 10px 20px ;
+    font-weight: 600;
+    background-color: #010101;
+    border: none;
+    border-radius: 5px;
+   
+}
+.btn13 {
+    width: 25%;
+    font-size: 16px;
+    padding: 10px 20px ;
+    font-weight: 600;
+    background-color: #14b835;
+    border: none;
+    color: white;
+    border-radius: 5px;
+   
+}
+.des{
+ min-height: auto;
+  width: 75vw; 
+  border-radius: 8px;
+  margin-left: 200px;
+  margin-right: 200px; 
+  display: flex;
+  background-color: white;
+  gap: 30px;
+  padding-top: 20px;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  justify-items: center;
+  padding-bottom: 60px;
+  border-radius: 8px;
+  margin-bottom: 40px;
+}
+.descheck{
+    font-size: 16px;
+    font-weight: 500;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #F2CCCC;
+    color: red;
+    width: auto;
+    text-align: center;
+    padding: 10px 50px 10px 50px;
+    border: none;
+    border-radius: 8px;
+    
+}
+
+
+
+
+.left-section {
+  flex: 1;
+  background: #fff;
+  min-height: auto;
+  width: 75vw; 
+  border-radius: 8px;
+  margin-left: 200px;
+  margin-right: 200px; 
+  padding-top: 30px;
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+}
+
+.details-table {
+  width: 100%;
+  border-collapse: collapse;
+  color: #000;
+}
+.tdcolor{
+    color: #8b8787;
+    font-weight: 600px;
+    font-size: 16px;
+}
+.thcolor{
+    color: #010101;
+    font-size: 16px;
+    font-weight: 600px;
+}
+
+.details-table td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.right-section {
+  flex: 1;
+  background: #fff;
+  padding: 20px;
+       min-height: auto;
+  width: 75vw; 
+  border-radius: 8px;
+  margin-left: 200px;
+  margin-right: 200px; 
+  padding-top: 30px;
+  box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+  margin-top: 40px;
+}
+
+.tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.tabs button {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background: #eee;
+}
+
+.tabs .active {
+  background: black;
+  color: white;
+}
+
+.features-list ul {
+  columns: 2; 
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.features-list li {
+  padding: 5px 0;
+}
+
+.formscheck{
+    background-color: black;
+    margin-top: 60px;
+}
+.form1check{
+    display: flex;
+    padding: 50px;
+    justify-content: space-around;
+}
+.sectioncheck{
+    width: 400px;
+    gap: 10px;
+}
+.sectioncheck a{
+    text-decoration: none;
+    color: rgb(129, 127, 125);
+    font-size: 12px;
+    margin-top: 10px;
+    font-weight: 400;
+}
+.sectioncheck h1{
+    color: aliceblue;
+    font-size: 14px;
+    font-weight: 600;
+}
+.sectioncheck img{
+    width: 100px;
+    height: 50px;
+}
+.section1check a{
+    font-size: 14px;
+    color: rgb(171, 172, 173);
+    width: 100%;
+    text-align: center;
+    text-decoration: none;
+}
+.section1check{
+    border-top: 0.2px solid rgb(54, 53, 53);
+    background-color: black;
+    padding: 30px;
+    text-align: center;
+    text-decoration: none;
+}
+.sectioncheck input{
+    border-radius: 5px;
+    padding: 8px 18px 8px 18px ;
+    background-color: rgb(60, 60, 60);
+    color: rgb(177, 179, 181);
+    width: 300px;
+    border: none;
+}
+
+
+.prev, .next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #ffffff33;
+  border: none;
+  color: white;
+  font-size: 1.5rem;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 50%;
+  z-index: 3;
+}
+.prev { left: 10px; }
+.next { right: 10px; }
+.dot.active { background: red; }
+/* ---------- Media Queries ---------- */
+
+/* Large tablets / small laptops (≤1199px) */
+@media (max-width: 1199px) {
+  .herocheck, .buycheck, .kmcheck, .check, .des, .left-section, .right-section {
+    width: 90vw;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .form1check {
+    gap: 30px;
+    padding: 40px;
+  }
+  .sectioncheck {
+    width: 320px;
+  }
+  .sectioncheck input {
+    width: 250px;
+  }
+}
+
+/* Tablets (≤991px) */
+@media (max-width: 991px) {
+  .herocheck, .buycheck, .kmcheck, .check, .des, .left-section, .right-section {
+    width: 95vw;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .kmcheck, .check {
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+  }
+  .name, .price {
+    width: 100%;
+    text-align: center;
+  }
+  .price { text-align: center; }
+  .check {
+    flex-direction: column;
+    gap: 20px;
+    padding: 30px 20px;
+  }
+  .btn12, .btn13, .btn14 {
+    width: 100%;
+  }
+
+  .form1check {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+    padding: 30px;
+  }
+  .sectioncheck {
+    width: 45%;
+    text-align: center;
+  }
+  .sectioncheck input {
+    width: 80%;
+  }
+}
+
+/* Mobile (≤767px) */
+@media (max-width: 767px) {
+  .navbarcheck { padding: 0 12px; }
+  .hamburgercheck { display: flex; }
+  .nav-linkscheck {
+    position: absolute;
+    top: 64px; left: 0; right: 0;
+    background: #000;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 8px 12px 12px;
+    display: none;
+  }
+  .km{
+    width: 100%;
+    margin-bottom: 10px;
+  }
+  .left-section{
+    width: 100%;
+    
+  }
+  .nav-linkscheck a {
+    padding: 12px 8px;
+    display: block;
+    border-radius: 6px;
+  }
+  .signin-btn {
+    width: 100%;
+    height: 44px;
+  }
+
+  .herocheck, .buycheck, .kmcheck, .check, .des, .left-section, .right-section {
+    width: 95vw;
+    margin: 15px auto;
+  }
+  .herocheck img {
+    height: 40vh;
+  }
+  .kmcheck, .check {
+    flex-direction: column;
+    align-items: center;
+  }
+  .btn12, .btn13, .btn14 {
+    width: 100%;
+  }
+  .features-list ul { columns: 1; }
+
+  .formscheck { margin-top: 0; }
+  .form1check {
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    gap: 25px;
+  }
+  .sectioncheck {
+    width: 100%;
+    text-align: center;
+  }
+  .sectioncheck h1 { font-size: 16px; margin-bottom: 10px; }
+  .sectioncheck a { font-size: 13px; }
+  .sectioncheck img { margin: 0 auto; }
+  .sectioncheck input {
+    width: 90%;
+    max-width: 300px;
+  }
+}
+
+/* -------- Navbar height adjustments -------- */
+@media (min-width: 600px) {
+  .navbarcheck { height: 72px; padding: 0 16px; }
+  .herocheck { padding-top: 72px; }
+}
+@media (min-width: 768px) {
+  .navbarcheck { height: 80px; padding: 0 24px; }
+  .herocheck { padding-top: 80px; }
+  .logocheck img { width: clamp(60px, 6vw, 100px); }
+  .nav-linkscheck { gap: 20px; }
+}
+@media (min-width: 992px) {
+  .navbarcheck { padding: 0 32px; }
+  .logocheck img { width: clamp(70px, 5vw, 120px); }
+}

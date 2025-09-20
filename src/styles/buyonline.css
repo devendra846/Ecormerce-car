@@ -1,0 +1,171 @@
+
+.buyonline{
+  display: flex;
+  height: auto;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  background: #000;
+  color: #fff;
+  padding: 40px;
+}
+
+.content {
+  max-width: 60%;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  margin-left: 5%;
+}
+h1 {
+  font-size: 48px;
+  font-weight: bold;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.highlight {
+  color: #e50914;
+  font-size: 48px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.subtitle {
+  margin: 10px 0 30px;
+  font-size: 18px;
+  color: #9cacaf;
+}
+
+.steps {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.stepes{
+  max-width: 260px;
+  gap: 10px;
+  display: flex;
+  justify-content: center;
+}
+
+.stepes h2 {
+  font-size: 140px;
+  color: #C00000;
+  margin-top: 0;
+}
+.stepess{
+  width: 300px;
+  height: auto;
+}
+
+.stepess h3 {
+  font-size: 20px;
+  color: #C00000;
+  gap: 0;
+
+}
+.stepess p{
+  font-size: 18px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #9cacaf;
+}
+
+.buy-btn {
+  margin-top: 30px;
+  padding: 15px 40px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  background: #C00000;
+  color: #fff;
+  border: none;
+  width: 100%;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.phone {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 0;
+  margin-right: 10%;
+  
+}
+
+.phone img {
+  width: 250px;
+  height: 500px;
+  background: #111;
+  border-radius: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+@media (max-width: 1199px) {
+  .buyonline {
+    padding: 30px;
+    width: 100%; 
+  }
+  .content h1, 
+  .highlight {
+    font-size: 42px;
+  }
+  .phone img {
+    width: 220px;
+    height: 440px;
+  }
+}
+
+@media (max-width: 991px) {
+  .buyonline {
+    flex-direction: column;
+    text-align: center;
+    width: 100%; 
+    padding: 20px;
+  }
+  .content {
+    max-width: 100%;
+    margin-left: 0;
+  }
+  .content h1,
+  .highlight {
+    font-size: 32px;
+  }
+  .subtitle {
+    font-size: 16px;
+  }
+  .phone {
+    margin-top: 30px;
+    margin-right: 0;
+  }
+  .phone img {
+    width: 200px;
+    height: 400px;
+  }
+}
+
+@media (max-width: 767px) {
+  .content h1,
+  .highlight {
+    font-size: 24px;
+  }
+  .subtitle {
+    font-size: 14px;
+  }
+  .steps {
+    flex-direction: column;
+    align-items: center;
+  }
+  .stepes h2 {
+    font-size: 80px;
+  }
+  .stepess h3 {
+    font-size: 16px;
+  }
+  .stepess p {
+    font-size: 14px;
+  }
+  .phone img {
+    width: 160px;
+    height: 320px;
+  }
+}

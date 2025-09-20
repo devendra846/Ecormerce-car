@@ -1,0 +1,116 @@
+
+.cars{
+    width: 100%;
+      background-color: #F5F5F5;
+}
+.head h1{
+    color: #000000;
+    text-align: center;
+    font-size: 48px;
+    width: 100%;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    font-weight: 600px;
+}
+.carses{
+    width: 100%;
+    display: flex;
+    padding-bottom: 40px;
+}
+.carcard{
+    width: 33%;
+    margin-left: 2%;
+    margin-right: 2%;
+    height: 400px;
+    border-radius: 10px;
+    background-color: white;
+    padding-bottom: 40px;
+}
+.carcard img{
+    width: 100%;
+    height: 250px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-bottom: 10px;
+    border-radius: 10px  10px 0px 0px;
+}
+ .carcard h2{
+    font-size: 24px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600px;
+    padding-left: 30px;
+ }
+ .carcard p {
+    color: #9d9a9a;
+    padding-left: 30px;
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+ }
+ .flex{
+    display: flex;
+    justify-content: space-between;
+ }
+ .flex button{
+    padding: 10px 15px;
+    border: none;
+    color: red;
+    font-size: 16px;
+    font-weight: 500;
+    background-color: white;
+ }
+ 
+/* Large Laptop (≤1199px) */
+@media (max-width: 1199px) {
+  .head h1 {
+    font-size: 40px;
+  }
+  .carcard {
+    width: 30%;
+    height: auto;
+  }
+}
+
+/* Tablets (≤991px) */
+@media (max-width: 991px) {
+  .head h1 {
+    font-size: 34px;
+  }
+  .carses {
+    justify-content: center;
+  }
+  .carcard {
+    width: 45%; /* 2 cards per row */
+    margin-bottom: 20px;
+    height: auto;
+  }
+}
+
+/* Mobile (≤767px) */
+@media (max-width: 767px) {
+  .head h1 {
+    font-size: 26px;
+    padding: 20px 0;
+    
+  }
+  .carcard {
+    width: 100%; 
+    flex-direction: column;
+    height: auto;
+  }
+  .carcard h2 {
+    font-size: 20px;
+  }
+  .carcard p {
+    font-size: 14px;
+  }
+  .flex {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .flex button {
+    align-self: flex-end;
+  }
+}

@@ -1,0 +1,184 @@
+.checkout-container {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  width: 100%;
+  justify-content: center;
+  justify-items: center;
+  align-items: center;
+  background: #f5f5f5;
+}
+
+.checkout-left {
+  background: #fff;
+  padding: 20px;
+  width: 60%;
+  border-radius: 10px;
+}
+.checkout-left img{
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    border-radius: 8px;
+    height: 70vh;
+}
+.checkout-left h1 {
+  margin-bottom: 10px;
+  padding: 20px;
+  text-align: center;
+}
+
+.coupon {
+  color: red;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.payment-method, .billing {
+  margin-bottom: 20px;
+}
+
+.payment-option {
+  border: 1px solid #ddd;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.trade-in {
+  margin: 20px 0;
+}
+
+.trade-note {
+  font-size: 13px;
+  color: #555;
+}
+
+.billing-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.billing-grid input, .billing-grid select {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  min-height: 100px;
+}
+
+.checkout-right {
+  width: 60%;
+}
+
+.order-summary {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.car-details {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.car-details img {
+  width: 100px;
+  border-radius: 6px;
+}
+
+.price-details {
+  border-top: 1px solid #ddd;
+  padding-top: 10px;
+  margin: 10px 0;
+}
+
+.price-details p, .price-details h4 {
+  display: flex;
+  justify-content: space-between;
+  margin: 5px 0;
+}
+
+.payment-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.btn-outline {
+  border: 1px solid #ddd;
+  padding: 12px;
+  border-radius: 6px;
+  background: #fff;
+  cursor: pointer;
+}
+
+.btn-primary {
+  padding: 12px;
+  border-radius: 6px;
+  background: red;
+  color: white;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.privacy-note {
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .checkout-container {
+    flex-direction: column;
+  }
+
+  .billing-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .car-details img {
+    width: 80px;
+  }
+}
+
+@media (max-width: 600px) {
+  .checkout-container {
+    padding: 10px;
+    width: 100%;
+  }
+
+  .checkout-left, .order-summary {
+    padding: 15px;
+  }
+  .checkout-left{
+    width: 100%;
+  }
+  .checkout-right{
+    width: 100%;
+  }
+   .checkout-left h1{
+    font-size: 18px;
+  }
+.checkout-left img{
+    width: 100%;
+    height: 30vh;
+  }
+  .btn-primary, .btn-outline {
+    font-size: 14px;
+    padding: 10px;
+  }
+}
